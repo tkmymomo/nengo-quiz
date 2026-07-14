@@ -2,60 +2,28 @@
 <title>重要年代120問クイズ</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <style>
-:root{
-  --bg:#eef2f6;            /* 藍白 */
+/* 明るい単一テーマ（空色の地×明るい藍×珊瑚のアクセント）。
+   端末がダークモードでも常にこの明るい配色で表示する */
+:root, :root[data-theme="dark"], :root[data-theme="light"]{
+  --bg:#eaf4fb;            /* 明るい空色 */
   --card:#ffffff;
-  --ink:#1c2f4a;           /* 深藍のインク */
-  --ink-soft:#5a6c85;
-  --line:#d5dde8;
-  --ai:#274b78;            /* 藍 */
-  --ai-strong:#1c3a60;
-  --shu:#c9503c;           /* 朱（アクセント） */
-  --shu-soft:#f6e3df;
-  --ok:#25795b;            /* 常磐緑 */
-  --ok-bg:#e2f2ea;
-  --ng:#bb3a4b;            /* 紅 */
-  --ng-bg:#f9e4e7;
-  --chip-on:#274b78;
+  --ink:#28405e;
+  --ink-soft:#6b7f99;
+  --line:#d8e4ef;
+  --ai:#3573b9;            /* 明るい藍 */
+  --ai-strong:#2a5f9e;
+  --shu:#f2764f;           /* 珊瑚色（アクセント） */
+  --shu-soft:#ffe9e0;
+  --ok:#2aa876;            /* 明るい緑 */
+  --ok-bg:#e0f6ec;
+  --ng:#e4586e;            /* 明るい紅 */
+  --ng-bg:#fde6ea;
+  --chip-on:#3573b9;
   --chip-on-text:#ffffff;
-  --keypad:#e3e9f1;
-  --shadow:0 2px 10px rgba(28,47,74,.08);
+  --keypad:#e2ecf6;
+  --shadow:0 2px 10px rgba(53,115,185,.12);
 }
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#0f1826;
-    --card:#182437;
-    --ink:#e7edf6;
-    --ink-soft:#93a3ba;
-    --line:#2b3b53;
-    --ai:#6f97c9;
-    --ai-strong:#8fb3de;
-    --shu:#e08268;
-    --shu-soft:#3a2a29;
-    --ok:#5cc396;
-    --ok-bg:#1c3a30;
-    --ng:#e78393;
-    --ng-bg:#42222a;
-    --chip-on:#6f97c9;
-    --chip-on-text:#0f1826;
-    --keypad:#223148;
-    --shadow:0 2px 10px rgba(0,0,0,.35);
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0f1826; --card:#182437; --ink:#e7edf6; --ink-soft:#93a3ba; --line:#2b3b53;
-  --ai:#6f97c9; --ai-strong:#8fb3de; --shu:#e08268; --shu-soft:#3a2a29;
-  --ok:#5cc396; --ok-bg:#1c3a30; --ng:#e78393; --ng-bg:#42222a;
-  --chip-on:#6f97c9; --chip-on-text:#0f1826; --keypad:#223148;
-  --shadow:0 2px 10px rgba(0,0,0,.35);
-}
-:root[data-theme="light"]{
-  --bg:#eef2f6; --card:#ffffff; --ink:#1c2f4a; --ink-soft:#5a6c85; --line:#d5dde8;
-  --ai:#274b78; --ai-strong:#1c3a60; --shu:#c9503c; --shu-soft:#f6e3df;
-  --ok:#25795b; --ok-bg:#e2f2ea; --ng:#bb3a4b; --ng-bg:#f9e4e7;
-  --chip-on:#274b78; --chip-on-text:#ffffff; --keypad:#e3e9f1;
-  --shadow:0 2px 10px rgba(28,47,74,.08);
-}
+html{color-scheme:light}
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
 html,body{margin:0; padding:0}
 body{
